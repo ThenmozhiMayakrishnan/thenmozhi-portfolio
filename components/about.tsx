@@ -27,9 +27,10 @@ export function About() {
               engineering trade-offs, and staying close to the code.
             </p>
             <p>
-              I have worked with product teams across SaaS platforms, enterprise
-              applications, and AI-enabled workflows. I value clear
-              communication, pragmatic architecture, and reliable delivery.
+              I have worked with product teams across SaaS platforms, marketing
+              operations products, decision-science applications, and AI-enabled
+              workflows. I value clear communication, pragmatic architecture, and
+              reliable delivery.
             </p>
             <a
               className="link"

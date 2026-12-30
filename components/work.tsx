@@ -1,12 +1,22 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ArrowUpRight, BrainCircuit, Cloud, Database, Workflow } from "lucide-react";
+import {
+  ArrowUpRight,
+  BarChart3,
+  BrainCircuit,
+  CalendarClock,
+  Cloud,
+  Database,
+  Workflow,
+} from "lucide-react";
 import { earlierWork, projects, workFilters } from "@/lib/content";
 import { Reveal } from "@/components/reveal";
 
 const icons = {
   "ai-assistant": BrainCircuit,
+  "ad-scheduler": CalendarClock,
+  reporting: BarChart3,
   saas: Database,
   twined: Workflow,
   billing: Cloud,
@@ -78,7 +88,7 @@ export function Work() {
               >
                 <div className="project-top">
                   <span>
-                    {project.number} / 0{projects.length}
+                    {project.number} / {String(projects.length).padStart(2, "0")}
                   </span>
                   <b>{project.type}</b>
                 </div>

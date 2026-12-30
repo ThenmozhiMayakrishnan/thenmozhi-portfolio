@@ -17,7 +17,14 @@ export const navItems = [
   { href: "#contact", label: "Contact" },
 ] as const;
 
-export const workFilters = ["All", "AI", "SaaS", "Mobile", "Payments"] as const;
+export const workFilters = [
+  "All",
+  "AI",
+  "SaaS",
+  "Automation",
+  "Mobile",
+  "Payments",
+] as const;
 
 export const projects = [
   {
@@ -37,9 +44,41 @@ export const projects = [
     tags: ["Python", "Django", "LangGraph", "PostgreSQL", "pgvector"],
   },
   {
+    id: "ad-scheduler",
+    filter: "Automation",
+    number: "02",
+    type: "Automation / Marketing ops",
+    title: "Cross-channel ad scheduling",
+    summary:
+      "A workflow that lets a client create one ad, connect media accounts, and schedule delivery while the system posts to each account.",
+    problem:
+      "Publishing the same campaign across several media accounts meant repeating setup and posting by hand for every destination.",
+    approach:
+      "Built a scheduling flow at TapClicks: create the ad once, connect the target accounts, choose when it should go live, and let the system handle posting.",
+    outcome:
+      "Campaign publishing became a scheduled, multi-account process instead of repeated manual work in each media account.",
+    tags: ["Scheduling", "Media APIs", "Automation", "SaaS"],
+  },
+  {
+    id: "reporting",
+    filter: "SaaS",
+    number: "03",
+    type: "SaaS / Reporting",
+    title: "Marketing reporting platform",
+    summary:
+      "Agency reporting software that pulls marketing data into dashboards, with microservices and AWS Lambda behind the product.",
+    problem:
+      "Agencies needed reliable reporting across advertising and analytics sources without assembling each client report by hand.",
+    approach:
+      "Worked on ReportGarden’s reporting product with Ruby on Rails, React, PHP, and PostgreSQL, and built microservices and Lambda functions for platform workloads.",
+    outcome:
+      "A more service-oriented reporting platform that could fetch, process, and present marketing performance data for client reporting.",
+    tags: ["Ruby on Rails", "React", "PHP", "PostgreSQL", "AWS Lambda"],
+  },
+  {
     id: "saas",
     filter: "SaaS",
-    number: "02",
+    number: "04",
     type: "SaaS / Backend",
     title: "Multi-tenant SaaS systems",
     summary:
@@ -55,7 +94,7 @@ export const projects = [
   {
     id: "twined",
     filter: "Mobile",
-    number: "03",
+    number: "05",
     type: "Mobile / Full stack",
     title: "Twined",
     summary:
@@ -71,7 +110,7 @@ export const projects = [
   {
     id: "billing",
     filter: "Payments",
-    number: "04",
+    number: "06",
     type: "Payments / Integration",
     title: "Subscription billing workflows",
     summary:
@@ -92,6 +131,7 @@ export const featureFilters = [
   "Platform",
   "Integrations",
   "Performance",
+  "Analytics",
 ] as const;
 
 export const complexFeatures = [
@@ -186,6 +226,26 @@ export const complexFeatures = [
     stack: ["Zapier", "n8n", "Webhooks"],
   },
   {
+    id: "ad-scheduler",
+    category: "Integrations",
+    title: "Cross-channel ad scheduling",
+    summary:
+      "Create one ad, connect media accounts, schedule it, and let the system post.",
+    details:
+      "At TapClicks, built automation so a client could create an ad once, connect destination media accounts, and schedule delivery. The system then posted the ad to the connected accounts.",
+    stack: ["Scheduling", "Media APIs", "Automation"],
+  },
+  {
+    id: "microservices",
+    category: "Platform",
+    title: "Microservices and AWS Lambda",
+    summary:
+      "Service-oriented and serverless workloads for a marketing reporting platform.",
+    details:
+      "At ReportGarden, worked on microservices and AWS Lambda so reporting workloads could be split into smaller services and event-driven functions.",
+    stack: ["Microservices", "AWS Lambda", "Ruby on Rails", "PostgreSQL"],
+  },
+  {
     id: "performance",
     category: "Performance",
     title: "Rendering, API, and query performance",
@@ -212,12 +272,24 @@ export const complexFeatures = [
     summary:
       "Interactive charts and reporting views for enterprise products.",
     details:
-      "Built visualisation interfaces with tools such as Highcharts, D3.js, and Chart.js so operational and marketing data could be explored in the product.",
-    stack: ["Highcharts", "D3.js", "Chart.js"],
+      "Built visualisation interfaces with tools such as D3.js, vis.js, Highcharts, Chart.js, and jsPlumb so operational, analytics, and marketing data could be explored in the product.",
+    stack: ["D3.js", "vis.js", "jsPlumb", "Highcharts", "Chart.js"],
+  },
+  {
+    id: "decision-apps",
+    category: "Analytics",
+    title: "Decision-science web applications",
+    summary:
+      "MEAN and MERN applications with interactive visualisations for analytics work.",
+    details:
+      "At Mu Sigma, a decision-sciences company, built web applications on MEAN and MERN stacks, using Python, Tornado, MongoDB, and MySQL, and visualising results with D3.js and vis.js.",
+    stack: ["MEAN", "MERN", "Python", "Tornado", "D3.js", "vis.js"],
   },
 ] as const;
 
 export const earlierWork = [
+  "Decision-science visualisation applications",
+  "Marketing reporting dashboards",
   "Machine-learning safety solution",
   "Insurance fraud detection application",
   "Location-aware mobile product",
@@ -227,26 +299,26 @@ export const skillGroups = [
   {
     title: "Backend engineering",
     description:
-      "Laravel, PHP, Node.js, Express, Python, Django, REST APIs, and service design.",
-    related: "Multi-tenant services, billing workflows, and API integrations.",
+      "Laravel, PHP, Ruby on Rails, Node.js, Express, Python, Django, Tornado, REST APIs, and microservices.",
+    related: "Reporting services, Lambda workloads, billing workflows, and API integrations.",
   },
   {
     title: "Frontend engineering",
     description:
-      "Vue.js, React, TypeScript, Next.js, and responsive product interfaces.",
-    related: "Product UI, rendering performance, and visualization screens.",
+      "Vue.js, React, TypeScript, Next.js, D3.js, vis.js, jsPlumb, and responsive product interfaces.",
+    related: "Product UI, analytics visualisations, and marketing dashboards.",
   },
   {
     title: "Data and systems",
     description:
       "MySQL, PostgreSQL, MongoDB, Redis, pgvector, dbt, caching, and queues.",
-    related: "Tenant data, retrieval pipelines, and historical modelling.",
+    related: "MEAN/MERN data stores, tenant data, retrieval pipelines, and reporting datasets.",
   },
   {
     title: "Cloud and delivery",
     description:
-      "AWS, Azure, GCP, Docker, Linux, Nginx, CI/CD, and production support.",
-    related: "Deployments, production troubleshooting, and release ownership.",
+      "AWS, AWS Lambda, Azure, GCP, Docker, Linux, Nginx, CI/CD, and production support.",
+    related: "Serverless jobs, deployments, production troubleshooting, and release ownership.",
   },
   {
     title: "Applied AI",
@@ -280,9 +352,11 @@ export const jobs = [
     role: "Senior Full Stack Developer",
     company: "TapClicks India",
     summary:
-      "Translated business requirements into full-stack solutions and supported planning through delivery milestones.",
+      "Built product features for TapClicks, a marketing operations platform used by agencies and brands to manage advertising workflows, reporting, and campaign delivery.",
     highlights: [
-      "Worked across application development, requirements analysis, and solution planning.",
+      "Worked on automation that lets a client create one ad, connect media accounts, and schedule delivery.",
+      "The system posted the scheduled ad to the connected accounts, replacing repeated manual publishing.",
+      "Translated business requirements into full-stack solutions and supported planning through delivery.",
     ],
   },
   {
@@ -290,10 +364,11 @@ export const jobs = [
     role: "Senior Full Stack Developer",
     company: "ReportGarden Technologies",
     summary:
-      "Led a team of four engineers while building enterprise applications, integrations, and data visualizations.",
+      "Led a team of four engineers on ReportGarden, a marketing dashboard and reporting platform that agencies use to connect ad and analytics sources, visualise performance, and automate client reports.",
     highlights: [
-      "Built APIs and connected advertising and marketing platforms.",
-      "Delivered cloud-based workflows and visualization interfaces.",
+      "Built product features with Ruby on Rails, React, PHP, and PostgreSQL.",
+      "Worked on microservices and AWS Lambda for reporting-platform workloads.",
+      "Delivered APIs, advertising-platform integrations, and visualisation interfaces.",
     ],
   },
   {
@@ -301,9 +376,11 @@ export const jobs = [
     role: "Product Developer",
     company: "Mu Sigma Business Solutions",
     summary:
-      "Developed web applications with the MEAN stack and JavaScript visualization technologies.",
+      "Developed analytics applications at Mu Sigma, a decision-sciences company that helps enterprises turn data into business decisions through analytics, visualisation, and software.",
     highlights: [
-      "Built interactive visualizations and worked with AWS services.",
+      "Built web applications with MEAN and MERN stacks.",
+      "Created interactive visualisations with D3.js, vis.js, and jsPlumb.",
+      "Worked with Python, Tornado, MongoDB, MySQL, and AWS services.",
     ],
   },
   {
