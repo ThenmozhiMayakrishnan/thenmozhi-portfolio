@@ -645,6 +645,18 @@ h1 em {
   color: var(--muted);
 }
 
+.external-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.project-links,
+.feature-links,
+.timeline-links {
+  margin-top: 16px;
+}
+
 .project-toggle {
   margin-top: 20px;
   width: fit-content;

@@ -8,9 +8,11 @@ import {
   CalendarClock,
   Cloud,
   Database,
+  Gift,
   Workflow,
 } from "lucide-react";
 import { earlierWork, projects, workFilters } from "@/lib/content";
+import { ExternalLinks } from "@/components/external-links";
 import { Reveal } from "@/components/reveal";
 
 const icons = {
@@ -19,6 +21,7 @@ const icons = {
   reporting: BarChart3,
   saas: Database,
   twined: Workflow,
+  give2give: Gift,
   billing: Cloud,
 } as const;
 
@@ -102,6 +105,9 @@ export function Work() {
                     <span key={tag}>{tag}</span>
                   ))}
                 </div>
+                {"links" in project ? (
+                  <ExternalLinks links={project.links} className="project-links" />
+                ) : null}
                 <button
                   className="project-toggle"
                   type="button"

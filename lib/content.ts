@@ -58,6 +58,12 @@ export const projects = [
     outcome:
       "Campaign publishing became a scheduled, multi-account process instead of repeated manual work in each media account.",
     tags: ["Scheduling", "Media APIs", "Automation", "SaaS"],
+    links: [
+      {
+        href: "https://www.tapclicks.com",
+        label: "TapClicks",
+      },
+    ],
   },
   {
     id: "reporting",
@@ -74,6 +80,12 @@ export const projects = [
     outcome:
       "A more service-oriented reporting platform that could fetch, process, and present marketing performance data for client reporting.",
     tags: ["Ruby on Rails", "React", "PHP", "PostgreSQL", "AWS Lambda"],
+    links: [
+      {
+        href: "https://app.reportgarden.com",
+        label: "ReportGarden",
+      },
+    ],
   },
   {
     id: "saas",
@@ -106,11 +118,33 @@ export const projects = [
     outcome:
       "A full-stack case study in shipping a mobile product with the supporting application and API work required to keep it usable in production.",
     tags: ["Flutter", "React", "Node.js", "MongoDB"],
+    links: [
+      {
+        href: "https://play.google.com/store/apps/details?id=com.vkvtech.twined",
+        label: "Play Store",
+      },
+    ],
+  },
+  {
+    id: "give2give",
+    filter: "Mobile",
+    number: "06",
+    type: "Mobile / Rewards",
+    title: "Give2Give",
+    summary:
+      "A mobile app for free giveaways of new products, offering free samples to users who play and earn rewards.",
+    problem:
+      "People looking to try new products needed a simple way to receive free samples through a mobile experience.",
+    approach:
+      "Built Give2Give as a mobile app where users play, earn rewards, and claim free samples from product giveaways.",
+    outcome:
+      "A mobile giveaway product that connects new-product samples with play-and-earn rewards.",
+    tags: ["Mobile", "Rewards", "Giveaways"],
   },
   {
     id: "billing",
     filter: "Payments",
-    number: "06",
+    number: "07",
     type: "Payments / Integration",
     title: "Subscription billing workflows",
     summary:
@@ -284,6 +318,16 @@ export const complexFeatures = [
     details:
       "At Mu Sigma, a decision-sciences company, built web applications on MEAN and MERN stacks, using Python, Tornado, MongoDB, and MySQL, and visualising results with D3.js and vis.js.",
     stack: ["MEAN", "MERN", "Python", "Tornado", "D3.js", "vis.js"],
+    links: [
+      {
+        href: "https://www.mu-sigma.com/problem-definition-aops/",
+        label: "muAoPS",
+      },
+      {
+        href: "https://www.mu-sigma.com/founders-quirks/muuniverse-a-field-of-context-for-memory-in-complex-organizations/",
+        label: "muUniverse",
+      },
+    ],
   },
 ] as const;
 
@@ -339,6 +383,7 @@ export const jobs = [
     period: "Mar 2021 — Oct 2026",
     role: "Technical Lead",
     company: "ClearEstate Technologies Inc.",
+    url: "https://app.clearestate.com",
     summary:
       "Led and contributed to full-stack delivery of enterprise web applications, from requirements through deployment and production support.",
     highlights: [
@@ -351,6 +396,7 @@ export const jobs = [
     period: "Oct 2019 — Mar 2021",
     role: "Senior Full Stack Developer",
     company: "TapClicks India",
+    url: "https://www.tapclicks.com",
     summary:
       "Built product features for TapClicks, a marketing operations platform used by agencies and brands to manage advertising workflows, reporting, and campaign delivery.",
     highlights: [
@@ -363,6 +409,7 @@ export const jobs = [
     period: "Jun 2017 — Oct 2019",
     role: "Senior Full Stack Developer",
     company: "ReportGarden Technologies",
+    url: "https://app.reportgarden.com",
     summary:
       "Led a team of four engineers on ReportGarden, a marketing dashboard and reporting platform that agencies use to connect ad and analytics sources, visualise performance, and automate client reports.",
     highlights: [
@@ -381,6 +428,16 @@ export const jobs = [
       "Built web applications with MEAN and MERN stacks.",
       "Created interactive visualisations with D3.js, vis.js, and jsPlumb.",
       "Worked with Python, Tornado, MongoDB, MySQL, and AWS services.",
+    ],
+    links: [
+      {
+        href: "https://www.mu-sigma.com/problem-definition-aops/",
+        label: "muAoPS",
+      },
+      {
+        href: "https://www.mu-sigma.com/founders-quirks/muuniverse-a-field-of-context-for-memory-in-complex-organizations/",
+        label: "muUniverse",
+      },
     ],
   },
   {

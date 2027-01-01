@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { jobs } from "@/lib/content";
+import { ExternalLinks } from "@/components/external-links";
 import { Reveal } from "@/components/reveal";
 
 export function Experience() {
@@ -47,6 +48,17 @@ export function Experience() {
                           <li key={highlight}>{highlight}</li>
                         ))}
                       </ul>
+                      {"url" in job || "links" in job ? (
+                        <ExternalLinks
+                          className="timeline-links"
+                          links={[
+                            ...("url" in job
+                              ? [{ href: job.url, label: `Visit ${job.company}` }]
+                              : []),
+                            ...("links" in job ? job.links : []),
+                          ]}
+                        />
+                      ) : null}
                     </div>
                   ) : null}
                 </article>

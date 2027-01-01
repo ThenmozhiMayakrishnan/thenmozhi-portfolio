@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { complexFeatures, featureFilters } from "@/lib/content";
+import { ExternalLinks } from "@/components/external-links";
 import { Reveal } from "@/components/reveal";
 
 export function Features() {
@@ -89,6 +90,9 @@ export function Features() {
                 <span key={tag}>{tag}</span>
               ))}
             </div>
+            {"links" in active ? (
+              <ExternalLinks links={active.links} className="feature-links" />
+            ) : null}
           </article>
         </div>
       </div>
